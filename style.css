@@ -7,7 +7,7 @@
 body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     /* background-color: #9e4848; */
-    background-image: url(../../Pictures/ch1buz0/IMG_20250106_033713.jpg);
+    background-image: url(IMG_20250106_033713.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -51,7 +51,7 @@ nav a:hover{
 
 .manny{
     /* background-color: #7e443c; */
-    background-image: url(../../Pictures/ch1buz0/1962304437.jpg);
+    background-image: url(1962304437.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
